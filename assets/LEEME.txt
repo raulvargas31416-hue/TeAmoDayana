@@ -1,0 +1,12 @@
+Coloca aquí tus archivos con estos nombres EXACTOS (minúsculas):
+
+  cancion.mp3     -> la canción
+  portada.jpg     -> la portada de la canción
+  foto1.jpg
+  foto2.jpg
+  foto3.jpg
+  foto4.jpg
+  rosas-fondo.jpg -> (opcional) tu foto de rosas vino para el fondo del regalo
+
+Si falta alguno, la página muestra un reemplazo y no se rompe.
+Consejo: canción menos de 10 MB y fotos menos de 500 KB cada una.
